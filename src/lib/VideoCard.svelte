@@ -12,7 +12,7 @@
         {#if video.title}
           <h5 class="card-title">
             {#if linkTitle}
-              <a href={`/music/video/${video.url}/`}>{video.title}</a>
+              <a href={`/music/d/${video.url}/`}>{video.title}</a>
             {:else}
               {video.title}
             {/if}
