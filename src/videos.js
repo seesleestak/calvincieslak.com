@@ -86,4 +86,11 @@ export const videos = [
     url: "waste-it-with-you-tempesst",
     date: "2026-01-01",
   },
+  {
+    source: "https://media.calvincieslak.com/video/moon-river.mov",
+    thumbnail: "https://media.calvincieslak.com/image/moon-river.jpg",
+    title: "Moon River - Audrey Hepburn (Cover)",
+    url: "moon-river",
+    date: "2026-12-20",
+  },
 ].sort((a, b) => new Date(b.date).valueOf() - new Date(a.date).valueOf());
