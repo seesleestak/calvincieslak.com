@@ -14,7 +14,11 @@ const config = {
       assets: "dist",
     }),
     prerender: {
-      entries: ["/", ...Array.from({ length: pageCount }, (_, index) => `/music/${index + 1}/`)],
+      entries: [
+        "/",
+        ...Array.from({ length: pageCount }, (_, index) => `/music/${index + 1}/`),
+        ...videos.map((video) => `/music/video/${video.url}/`),
+      ],
     },
   },
 };
